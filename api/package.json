@@ -1,0 +1,24 @@
+{
+  "name": "infra-devops-basics-api",
+  "version": "1.0.0",
+  "description": "Simple REST API for DevOps/Infrastructure demonstration",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test tests/",
+    "lint": "npx eslint src/ tests/"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Leonardo Lunardelli",
+  "license": "MIT"
+}
